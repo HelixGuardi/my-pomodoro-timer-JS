@@ -1,0 +1,60 @@
+/* Global Styles */
+:root {
+  /* fonts */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* dark mode */
+  --dark-mode-surface: #111317;
+  --dark-mode-inverse-surface: #e2e2e8;
+  --dark-mode-neutral: #0f1115;
+  --dark-mode-primary: #ff6b4a;
+  --dark-mode-secondary: #34d399;
+  --dark-mode-tertiary: #818cf8;
+  --dark-mode-muted: #5e5f5f;
+  --dark-mode-selected: #242527;
+
+  /* light mode */
+  --light-mode-surface: #f9f9ff;
+  --light-mode-inverse-surface: #263143;
+  --light-mode-neutral: #1e293b;
+  --light-mode-primary: #ff5a36;
+  --light-mode-secondary: #10b981;
+  --light-mode-tertiary: #0ea5e9;
+}
+
+/* App Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: inherit;
+}
+
+.App {
+  width: 100dvw;
+  height: 100dvh;
+  background-color: var(--dark-mode-surface);
+
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+/* <main> content (modebar, timerRing y TimerControls) */
+main{
+  display: flex; 
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 35px;
+}
+

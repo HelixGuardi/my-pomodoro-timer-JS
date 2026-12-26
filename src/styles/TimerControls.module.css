@@ -1,0 +1,97 @@
+/* ===== Contenedor ===== */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;                    /* gap-5 */
+  width: 100%;                     /* w-full */
+}
+
+/* ===== Reset Button ===== */
+.controlsResetBtn {
+  position: relative;
+  width: 3.5rem;                   /* w-14 */
+  height: 3.5rem;                  /* h-14 */
+  border-radius: 9999px;           /* rounded-full */
+  background-color: rgba(0, 0, 0, 0.05); /* bg-black/5 */
+  color: rgb(82 82 82);            /* text-neutral-600 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;       /* transition-all duration-200 */
+  border: 1px solid rgba(0, 0, 0, 0.03); /* border-black/[0.03] */
+  cursor: pointer;
+  padding: 0;
+}
+
+.controlsResetBtn:hover {
+  background-color: rgba(0, 0, 0, 0.1); /* hover:bg-black/10 */
+}
+
+.controlsResetBtn:active {
+  transform: scale(0.95);          /* active:scale-95 */
+}
+
+.controlsResetIcon {
+  font-size: 35px;                 /* text-[22px] */
+  transition: transform 0.3s ease; /* transition-transform duration-300 */
+  display: inline-block;
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.controlsResetBtn:hover .controls__reset-icon {
+  transform: rotate(-45deg);       /* hover:-rotate-45 */
+}
+
+/* ===== Play / Pause Button ===== */
+.controlsPlayBtn {
+  height: 4rem;                    /* h-16 */
+  padding: 0 2.5rem;               /* px-10 */
+  border-radius: 9999px;           /* rounded-full */
+  background-color: #ff6b4a;       /* bg-[#ff6b4a] */
+  color: #ffffff;    
+  text-align: center;              /* text-white */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;                   /* gap-2.5 */
+  box-shadow: 0 8px 24px rgba(255, 107, 74, 0.35); /* shadow-[...] */
+  transition: all 0.3s ease;       /* transition-all duration-300 */
+  border: none;
+  cursor: pointer;
+}
+
+.controlsPlayBtn:hover {
+  opacity: 0.95;                   /* hover:opacity-95 */
+}
+
+.controlsPlayBtn:active {
+  transform: scale(0.95);          /* active:scale-95 */
+}
+
+.controlsPlayIcon {
+  font-size: 30px;                 /* text-[28px] */
+  font-variation-settings: 'FILL' 1; /* fill-current (para Material Symbols) */
+}
+
+.controlsPlayLabel {
+  font-size: 1rem;                 /* text-base */
+  font-weight: 600;                /* font-semibold */
+  letter-spacing: -0.025em;        /* tracking-tight */
+}
+
+/* ===== Modo oscuro ===== */
+@media (prefers-color-scheme: dark) {
+  .controlsResetBtn {
+    background-color: rgba(255, 255, 255, 0.1);  /* dark:bg-white/10 */
+    color: rgb(212 212 212);                     /* dark:text-neutral-300 */
+    border-color: rgba(255, 255, 255, 0.05);     /* dark:border-white/[0.05] */
+  }
+
+  .controlsResetBtn:hover {
+    background-color: rgba(255, 255, 255, 0.15); /* dark:hover:bg-white/15 */
+  }
+}

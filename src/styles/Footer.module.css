@@ -1,0 +1,16 @@
+footer {
+  width: 100%;
+  padding: 1.5rem 2.5rem;
+  color: var(--dark-mode-inverse-surface);
+  word-spacing: 0.15rem;;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+footer > p {
+  color: var(--dark-mode-muted);
+}

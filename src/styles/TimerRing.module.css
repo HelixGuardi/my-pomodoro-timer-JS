@@ -1,0 +1,42 @@
+.timerRingContainer {
+  user-select: none;
+  position: relative;
+  width: min(78dvw, calc(100dvh - 330px), 340px);
+  min-width: 220px;
+  aspect-ratio: 1;
+}
+
+.ringProgress {
+  stroke-width: 4%;
+  fill: none;
+}
+
+.ringTrack {
+  stroke-width: 4%;
+  fill: none;
+}
+
+.timerDisplay{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  font-size: 0.95rem;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.timerDisplay span {
+ font-weight: 500;
+ color: var(--dark-mode-muted);
+}
+
+.timerDisplay output {
+  color: var(--dark-mode-inverse-surface);
+  font-size: 2.7em;
+  font-weight: 600;
+  }

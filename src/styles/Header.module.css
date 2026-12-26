@@ -1,0 +1,43 @@
+header {
+  padding: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+}
+
+.modeIndicator {
+  content: "";
+  width: 0.8rem;
+  height: 0.8rem;
+  background: var(--dark-mode-primary);
+  border-radius: 50%;
+}
+
+.appTitle {
+  font-size: 1.3rem;
+  color: var(--dark-mode-inverse-surface);
+}
+
+.themeToggleBtn{
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 10px;
+  font-size: 1.25rem;
+  background: #292b2f;
+  box-shadow: 0 0px 15px rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 50%;
+  color: var(--dark-mode-inverse-surface);
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
